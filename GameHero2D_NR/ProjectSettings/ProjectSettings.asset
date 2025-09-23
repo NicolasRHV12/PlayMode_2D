@@ -594,8 +594,8 @@ PlayerSettings:
   apiCompatibilityLevelPerPlatform: {}
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: GameHero2D_NR
-  metroPackageVersion: 
+  metroPackageName: GameHero2DNR
+  metroPackageVersion: 1.0.0.0
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
@@ -603,7 +603,7 @@ PlayerSettings:
   metroCertificateNotAfter: 0000000000000000
   metroApplicationDescription: GameHero2D_NR
   wsaImages: {}
-  metroTileShortName: 
+  metroTileShortName: GameHero2D_NR
   metroTileShowName: 0
   metroMediumTileShowName: 0
   metroLargeTileShowName: 0
