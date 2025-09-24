@@ -3,11 +3,13 @@ using System.Collections.Generic;
 using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 using UnityEngine.Rendering;
+using TMPro;
 
 public class GameControllerScene1 : MonoBehaviour
 {
     public Timer tiempoEscena;
-
+    public TMPro.TextMeshProUGUI textApple;
+    public TMPro.TextMeshProUGUI textBanana;
     // Start is called before the first frame update
     void Start()
     {
@@ -15,9 +17,17 @@ public class GameControllerScene1 : MonoBehaviour
     }
 
     // Update is called once per frame
+    // Update is called once per frame
     void Update()
     {
-        
+        if(GameManager.Instance != null)
+        {
+            int apple = GameManager.Instance.ScoreApple;
+            int bananas = GameManager.Instance.ScoreBanana;
+
+            textApple.text = apple.ToString();
+            textBanana.text = bananas.ToString();
+        }
     }
 
     public void AddTime()
